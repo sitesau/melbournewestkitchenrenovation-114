@@ -1,0 +1,22 @@
+{
+  "wheel_id": 979,
+  "structure": "umbrella",
+  "slug": "melbournewestkitchenrenovation-114",
+  "project": "kitchen-renovations-melbourne-west-beginner-guide-18345a4df3ab8",
+  "parent_t1_ref": "melbournewestkitchenrenovation-156",
+  "node_role": "feeder",
+  "money_target": "melbournewestkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations melbourne west beginner guide",
+  "intended_url": "https://sitesau.github.io/melbournewestkitchenrenovation-114/",
+  "tier": "T2",
+  "writeback_nonce": "c7f894c0d913c3c1",
+  "links": [
+    {
+      "target_url": "http://kitchen-renovations-melbourne-west-pros-and-cons-2be321099b37ee.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this kitchen renovations melbourne west pros and cons guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
